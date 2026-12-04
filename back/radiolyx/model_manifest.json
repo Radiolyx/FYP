@@ -1,0 +1,51 @@
+{
+  "biovilt_chexpert": {
+    "filename": "biovilt_chexpert_best.pt",
+    "architecture": "biovilt",
+    "preprocessing": "plain",
+    "type": "chest_xray",
+    "dataset": "CheXpert"
+  },
+  "biovilt_cxr14": {
+    "filename": "biovilt_cxr14_best.pt",
+    "architecture": "biovilt",
+    "preprocessing": "plain",
+    "type": "chest_xray",
+    "dataset": "ChestX-ray14"
+  },
+  "biovilt_padchest": {
+    "filename": "biovilt_padchest_pc_best.pt",
+    "architecture": "biovilt",
+    "preprocessing": "minmax",
+    "type": "chest_xray",
+    "dataset": "PadChest"
+  },
+  "medclip_chexpert": {
+    "filename": "medclip_chexpert_best.pt",
+    "architecture": "medclip",
+    "preprocessing": "plain",
+    "type": "chest_xray",
+    "dataset": "CheXpert"
+  },
+  "medclip_cxr14": {
+    "filename": "medclip_cxr14_best.pt",
+    "architecture": "medclip",
+    "preprocessing": "plain",
+    "type": "chest_xray",
+    "dataset": "ChestX-ray14"
+  },
+  "medclip_padchest": {
+    "filename": "medclip_padchest_pc_best.pt",
+    "architecture": "medclip",
+    "preprocessing": "minmax",
+    "type": "chest_xray",
+    "dataset": "PadChest"
+  },
+  "densenet121_padchest": {
+    "filename": "densenet121_padchest_pc_best.pt",
+    "architecture": "densenet121",
+    "preprocessing": "minmax",
+    "type": "chest_xray",
+    "dataset": "PadChest"
+  }
+}

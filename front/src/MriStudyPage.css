@@ -1,0 +1,1258 @@
+.mri-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  color: #e2e2eb;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgb(138 63 252 / 9%), transparent 34rem),
+    #111319;
+}
+
+.mri-main {
+  padding: 22px 20px 48px;
+}
+
+.mri-content {
+  display: flex;
+  width: min(100%, 980px);
+  flex-direction: column;
+  gap: 18px;
+  margin: 0 auto;
+}
+
+.mri-back-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  color: #cdc2d8;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.mri-back-link:hover {
+  color: #d4bbff;
+}
+
+.mri-back-link .material-symbols-outlined {
+  font-size: 17px;
+}
+
+.mri-page-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.mri-eyebrow {
+  color: #00eefc;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.mri-page-heading h1 {
+  margin: 0;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(24px, 5vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.mri-page-heading p,
+.mri-section-heading p {
+  margin: 0;
+  color: #bfb4cc;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.mri-card,
+.mri-status-banner {
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 12px;
+  background: #191b22;
+}
+
+.mri-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+}
+
+.mri-upload-form {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.mri-status-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border-color: rgb(255 180 171 / 28%);
+  background: #242025;
+  color: #ffb4ab;
+}
+
+.mri-status-banner > .material-symbols-outlined {
+  flex: 0 0 auto;
+  font-size: 20px;
+}
+
+.mri-status-banner strong {
+  color: #ffb4ab;
+  font-size: 13px;
+}
+
+.mri-status-banner p,
+.mri-status-banner ul {
+  margin: 5px 0 0;
+  color: #d7cbd4;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.mri-status-banner ul {
+  padding-left: 18px;
+}
+
+.mri-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.mri-section-heading > .material-symbols-outlined {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 9px;
+  color: #d4bbff;
+  background: #282a30;
+  font-size: 21px;
+}
+
+.mri-section-heading > div {
+  min-width: 0;
+  flex: 1;
+}
+
+.mri-section-heading h2 {
+  margin: 0 0 3px;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.mri-file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.mri-upload-actions,
+.mri-report-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.mri-sequence-grid,
+.mri-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mri-sequence-upload {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 12px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 9px;
+  background: #111319;
+}
+
+.mri-sequence-upload h3 {
+  margin: 0;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+}
+
+.mri-patient-form {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid rgb(255 255 255 / 8%);
+}
+
+.mri-patient-form .mri-section-heading > .material-symbols-outlined {
+  color: #b7e7e5;
+}
+
+.mri-patient-fields {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mri-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
+  color: #cdc2d8;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mri-field > span > span {
+  color: #ffb4ab;
+}
+
+.mri-field-wide {
+  grid-column: 1 / -1;
+}
+
+.mri-field input,
+.mri-field select,
+.mri-field textarea {
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 10px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 7px;
+  color: #e2e2eb;
+  background: #111319;
+  font: inherit;
+  font-weight: 400;
+}
+
+.mri-field textarea {
+  min-height: 82px;
+  resize: vertical;
+}
+
+.mri-field input:focus,
+.mri-field select:focus,
+.mri-field textarea:focus {
+  border-color: #9ce5e4;
+  outline: 2px solid rgb(156 229 228 / 20%);
+  outline-offset: 1px;
+}
+
+.mri-field input:disabled,
+.mri-field select:disabled,
+.mri-field textarea:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.mri-file-details {
+  overflow-wrap: anywhere;
+  color: #bfb4cc;
+  font-size: 11px;
+}
+
+.mri-secondary-button,
+.mri-primary-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+  color: #e2e2eb;
+  background: #282a30;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease,
+    opacity 150ms ease;
+}
+
+.mri-secondary-button:hover:not(:disabled) {
+  border-color: rgb(212 187 255 / 45%);
+  background: #33343b;
+}
+
+.mri-primary-button {
+  width: fit-content;
+  border-color: transparent;
+  color: #41008b;
+  background: #d4bbff;
+}
+
+.mri-primary-button:hover:not(:disabled) {
+  background: #ebdcff;
+}
+
+.mri-primary-button:disabled,
+.mri-secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.mri-secondary-button .material-symbols-outlined,
+.mri-primary-button .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.mri-preview {
+  display: flex;
+  width: 100%;
+  min-height: 150px;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 9px;
+  background: #111319;
+}
+
+.mri-preview img {
+  display: block;
+  width: min(100%, 620px);
+  max-height: 480px;
+  object-fit: contain;
+}
+
+.mri-preview-grid .mri-preview {
+  min-width: 0;
+  min-height: 0;
+}
+
+.mri-preview-grid .mri-preview img {
+  width: 100%;
+  max-height: 320px;
+}
+
+.mri-slice-control {
+  display: grid;
+  gap: 9px;
+  color: #d7cbd4;
+  font-size: 12px;
+}
+
+.mri-slice-control input {
+  width: 100%;
+  accent-color: #d4bbff;
+}
+
+.mri-validation-note {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid rgb(255 211 138 / 24%);
+  border-radius: 8px;
+  color: #f2d5a5;
+  background: #242025;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.mri-preview figcaption {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  color: #968da1;
+  font-size: 10px;
+  text-align: center;
+}
+
+.mri-preview-empty {
+  display: grid;
+  min-height: 120px;
+  place-items: center;
+  color: #bfb4cc;
+  font-size: 12px;
+}
+
+.mri-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin: 0;
+  color: #ffb4ab;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.mri-state-badge {
+  margin-left: auto;
+  padding: 4px 7px;
+  border-radius: 4px;
+  color: #ffb4ab;
+  background: rgb(255 180 171 / 10%);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.mri-model-list {
+  display: grid;
+  gap: 6px;
+}
+
+.mri-model-row {
+  display: grid;
+  grid-template-columns: minmax(100px, 0.8fr) minmax(180px, 1.5fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 9px 10px;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 7px;
+  color: #bfb4cc;
+  font-size: 10px;
+}
+
+.mri-model-row span:nth-child(2) {
+  overflow-wrap: anywhere;
+  color: #968da1;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.mri-model-row strong {
+  color: #bfb4cc;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.mri-class-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.mri-class-card {
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 9px;
+  background: #111319;
+}
+
+.mri-class-card h3 {
+  margin: 0 0 10px;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+}
+
+.mri-class-card p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 7px 0 0;
+  color: #bfb4cc;
+  font-size: 10px;
+}
+
+.mri-class-card p strong {
+  color: #e2e2eb;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+}
+
+.mri-class-card .mri-unavailable,
+.mri-unavailable {
+  display: block;
+  margin: 0;
+  color: #968da1;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.mri-prose {
+  color: #d5cfdb;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.mri-prose p {
+  margin: 0 0 10px;
+}
+
+.mri-prose h3 {
+  margin: 14px 0 5px;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+}
+
+.mri-prose ul {
+  margin: 0 0 10px;
+  padding-left: 20px;
+}
+
+.mri-report-sheet {
+  display: flex;
+  width: min(100%, 1120px);
+  flex-direction: column;
+  gap: 18px;
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid #c4c6cf;
+  border-radius: 4px;
+  color: #1a1c1e;
+  background: #faf8f5;
+  box-shadow: 0 12px 35px rgb(0 0 0 / 18%);
+}
+
+.mri-report-masthead,
+.mri-report-brand,
+.mri-report-toolbar,
+.mri-report-brand > div,
+.mri-report-image-panel > header,
+.mri-report-findings > header,
+.mri-report-section > header,
+.mri-report-footer,
+.mri-report-footer > div {
+  display: flex;
+}
+
+.mri-report-masthead {
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #c4c6cf;
+}
+
+.mri-report-brand {
+  min-width: 0;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.mri-report-brand > .material-symbols-outlined {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 5px;
+  color: #fff;
+  background: #022448;
+  font-size: 22px;
+}
+
+.mri-report-brand > div {
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mri-report-brand p,
+.mri-report-brand h2,
+.mri-report-brand span,
+.mri-report-image-panel h3,
+.mri-report-findings h3,
+.mri-report-section h3 {
+  margin: 0;
+}
+
+.mri-report-brand p,
+.mri-report-image-meta,
+.mri-report-detail > span,
+.mri-report-indication > span,
+.mri-report-toolbar,
+.mri-report-image-panel > header > span,
+.mri-report-findings > header > span,
+.mri-report-section > header > span,
+.mri-report-footer > div:last-child,
+.mri-report-file-name {
+  color: #555f70;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.035em;
+}
+
+.mri-report-brand p {
+  color: #022448;
+  text-transform: uppercase;
+}
+
+.mri-report-brand h2 {
+  color: #1a1c1e;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(17px, 2.5vw, 23px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.mri-report-brand span {
+  color: #555f70;
+  font-size: 11px;
+}
+
+.mri-report-toolbar {
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+}
+
+.mri-report-status {
+  padding: 5px 9px;
+  border-radius: 999px;
+  color: #022448;
+  background: #d6e0f4;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.mri-report-print-button {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 10px;
+  border: 1px solid #c4c6cf;
+  border-radius: 6px;
+  color: #022448;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mri-report-print-button:hover {
+  background: #f4f2ee;
+}
+
+.mri-report-print-button .material-symbols-outlined {
+  font-size: 16px;
+}
+
+.mri-report-patient {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px 16px;
+  padding: 16px;
+  border: 1px solid #d3d5d9;
+  border-radius: 4px;
+  background: #f4f2ee;
+}
+
+.mri-report-detail {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mri-report-detail > strong {
+  overflow-wrap: anywhere;
+  color: #1a1c1e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mri-report-detail:first-child {
+  grid-column: span 2;
+}
+
+.mri-report-detail:nth-child(5) {
+  grid-column: span 2;
+}
+
+.mri-report-indication {
+  grid-column: 1 / -1;
+  padding-top: 10px;
+  border-top: 1px solid #c4c6cf;
+}
+
+.mri-report-indication p {
+  margin: 5px 0 0;
+  color: #1a1c1e;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 14px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.mri-report-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.mri-report-image-panel,
+.mri-report-findings,
+.mri-report-section {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #d3d5d9;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.mri-report-image-panel > header,
+.mri-report-findings > header,
+.mri-report-section > header {
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.mri-report-image-panel h3,
+.mri-report-findings h3,
+.mri-report-section h3 {
+  color: #1a1c1e;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.mri-report-sequences {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.mri-report-sequences figure {
+  min-width: 0;
+  margin: 0;
+  padding: 5px;
+  border: 1px solid #d3d5d9;
+  background: #111319;
+}
+
+.mri-report-sequences img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.mri-report-sequences figcaption {
+  padding-top: 5px;
+  color: #fff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  text-align: center;
+}
+
+.mri-report-image-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  padding-top: 9px;
+}
+
+.mri-report-file-name {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.mri-report-findings {
+  background: #faf8f5;
+}
+
+.mri-finding-card {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid #d3d5d9;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.mri-finding-card header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #d3d5d9;
+}
+
+.mri-finding-card h4 {
+  margin: 0;
+  color: #1a1c1e;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+}
+
+.mri-finding-card header span {
+  color: #555f70;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.mri-finding-card p {
+  margin: 5px 0 0;
+  color: #43474e;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.mri-finding-card p strong {
+  color: #1a1c1e;
+}
+
+.mri-report-overview,
+.mri-report-section > p,
+.mri-report-section li {
+  margin: 0;
+  color: #43474e;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.mri-report-overview {
+  margin-bottom: 10px;
+}
+
+.mri-score-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #d3d5d9;
+  background: #fff;
+}
+
+.mri-score-table {
+  width: 100%;
+  min-width: 510px;
+  border-collapse: collapse;
+  color: #43474e;
+  font-size: 10px;
+  text-align: left;
+}
+
+.mri-score-table thead {
+  background: #f4f2ee;
+}
+
+.mri-score-table th,
+.mri-score-table td {
+  padding: 9px 7px;
+  border-bottom: 1px solid #dfe0e3;
+  white-space: nowrap;
+}
+
+.mri-score-table th {
+  color: #555f70;
+  font-weight: 700;
+}
+
+.mri-score-table tbody th {
+  color: #1a1c1e;
+  text-align: left;
+}
+
+.mri-score-table td {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.mri-finding-table {
+  min-width: 460px;
+}
+
+.mri-finding-table td {
+  max-width: 260px;
+  white-space: normal;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 13px;
+  line-height: 1.4;
+  vertical-align: top;
+}
+
+.mri-finding-table th:last-child,
+.mri-finding-table td:last-child {
+  text-align: center;
+}
+
+.mri-patient-summary {
+  background: #f4f2ee;
+}
+
+.mri-report-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mri-report-section > header {
+  margin-bottom: 0;
+}
+
+.mri-report-section ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.mri-report-section li {
+  padding-left: 2px;
+}
+
+.mri-report-edit {
+  display: grid;
+  gap: 7px;
+  color: #555f70;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.mri-report-edit textarea {
+  width: 100%;
+  min-height: 90px;
+  resize: vertical;
+  padding: 10px;
+  border: 1px solid #c4c6cf;
+  border-radius: 4px;
+  color: #1a1c1e;
+  background: #fff;
+  font: 14px/1.55 'Newsreader', Georgia, serif;
+}
+
+.mri-report-edit textarea:focus {
+  border-color: #022448;
+  outline: 2px solid rgb(2 36 72 / 12%);
+  outline-offset: 1px;
+}
+
+.mri-report-interpretation-print {
+  display: none;
+  white-space: pre-wrap;
+}
+
+.mri-report-disclaimer {
+  padding-top: 9px;
+  border-top: 1px solid #d3d5d9;
+  font-size: 12px !important;
+}
+
+.mri-report-footer {
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #c4c6cf;
+}
+
+.mri-report-footer > div {
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mri-report-footer > div:first-child strong {
+  color: #1a1c1e;
+  font-size: 13px;
+}
+
+.mri-report-footer > div:first-child span {
+  color: #555f70;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 12px;
+}
+
+.mri-report-footer > div:last-child {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.mri-disclaimer {
+  padding-top: 9px;
+  border-top: 1px solid rgb(255 255 255 / 9%);
+}
+
+@media (max-width: 700px) {
+  .mri-main {
+    padding: 18px 14px 32px;
+  }
+
+  .mri-class-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mri-model-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .mri-sequence-grid,
+  .mri-preview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mri-report-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .mri-report-sheet {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .mri-report-masthead {
+    flex-direction: column;
+  }
+
+  .mri-report-toolbar {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .mri-report-patient {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .mri-report-sequences img {
+    height: 120px;
+  }
+
+  .mri-report-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .mri-report-footer > div:last-child {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 420px) {
+  .mri-patient-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mri-field-wide {
+    grid-column: auto;
+  }
+
+  .mri-report-patient {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mri-report-detail:first-child,
+  .mri-report-detail:nth-child(5) {
+    grid-column: auto;
+  }
+}
+
+@page {
+  size: A4;
+  margin: 7mm;
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    min-width: 0 !important;
+    min-height: 0 !important;
+    color: #1a1c1e !important;
+    background: #fff !important;
+  }
+
+  .mri-page {
+    min-height: 0;
+    color: #1a1c1e;
+    background: #fff;
+  }
+
+  .portal-topbar,
+  .mri-back-link,
+  .mri-page-heading,
+  .mri-upload-card,
+  .mri-status-banner,
+  .mri-validation-note,
+  .mri-slice-review,
+  .mri-card:not(.mri-report),
+  .mri-no-print {
+    display: none !important;
+  }
+
+  .mri-main {
+    padding: 0;
+  }
+
+  .mri-content {
+    width: 100%;
+    gap: 0;
+  }
+
+  .mri-report-sheet {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    gap: 7px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    color: #1a1c1e;
+    background: #fff;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .mri-report-masthead {
+    gap: 8px;
+    padding-bottom: 7px;
+  }
+
+  .mri-report-brand {
+    gap: 7px;
+  }
+
+  .mri-report-brand > .material-symbols-outlined {
+    width: 25px;
+    height: 25px;
+    font-size: 16px;
+  }
+
+  .mri-report-brand h2 {
+    font-size: 14pt;
+  }
+
+  .mri-report-brand p,
+  .mri-report-image-meta,
+  .mri-report-detail > span,
+  .mri-report-indication > span,
+  .mri-report-toolbar,
+  .mri-report-image-panel > header > span,
+  .mri-report-findings > header > span,
+  .mri-report-section > header > span,
+  .mri-report-footer > div:last-child,
+  .mri-report-file-name {
+    font-size: 7pt;
+  }
+
+  .mri-report-patient,
+  .mri-report-image-panel,
+  .mri-report-findings,
+  .mri-report-section {
+    padding: 7px;
+    break-inside: avoid;
+  }
+
+  .mri-report-patient {
+    gap: 6px 10px;
+  }
+
+  .mri-report-detail > strong {
+    font-size: 8pt;
+  }
+
+  .mri-report-indication {
+    padding-top: 5px;
+  }
+
+  .mri-report-indication p {
+    margin-top: 3px;
+    font-size: 9pt;
+  }
+
+  .mri-report-columns {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    gap: 6px;
+  }
+
+  .mri-report-image-panel > header,
+  .mri-report-findings > header,
+  .mri-report-section > header {
+    gap: 5px;
+    margin-bottom: 5px;
+  }
+
+  .mri-report-image-panel h3,
+  .mri-report-findings h3,
+  .mri-report-section h3 {
+    font-size: 10pt;
+  }
+
+  .mri-report-sequences {
+    gap: 3px;
+  }
+
+  .mri-report-sequences figure {
+    padding: 2px;
+  }
+
+  .mri-report-sequences img {
+    height: 115px;
+  }
+
+  .mri-report-sequences figcaption {
+    font-size: 7pt;
+  }
+
+  .mri-score-table {
+    min-width: 0;
+    font-size: 7pt;
+  }
+
+  .mri-score-table th,
+  .mri-score-table td {
+    padding: 4px;
+  }
+
+  .mri-report-overview,
+  .mri-report-section > p,
+  .mri-report-section li {
+    font-size: 9pt;
+  }
+
+  .mri-report-edit {
+    display: none;
+  }
+
+  .mri-report-interpretation-print {
+    display: block;
+  }
+
+  .mri-report-footer {
+    gap: 6px;
+    padding-top: 6px;
+    break-inside: avoid;
+  }
+
+  .mri-report-footer > div:first-child strong {
+    font-size: 8pt;
+  }
+
+  .mri-report-footer > div:first-child span {
+    font-size: 7pt;
+  }
+}

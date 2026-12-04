@@ -1,0 +1,7 @@
+run_time,model,threshold_mode,epochs_trained,best_val_auc,train_samples,test_loss,Class,Support,Thr,Accuracy,Precision,Recall,F1,AUC,ExactMatchAcc,MicroF1
+2026-11-18 03:55:15,BioViL-ResNet50,thr_tuned,8,0.9002,38344,0.3601,Negative,3398,0.2907,0.8627,0.8598,0.9635,0.9087,0.9022,,
+2026-11-18 03:55:15,BioViL-ResNet50,thr_tuned,8,0.9002,38344,0.3601,Positive,1396,0.4474,0.8592,0.7914,0.7013,0.7436,0.9021,,
+2026-11-18 03:55:15,BioViL-ResNet50,thr_tuned,8,0.9002,38344,0.3601,OVERALL (macro avg),4794,,0.861,0.8256,0.8324,0.8262,0.9021,0.8348,0.8645
+2026-11-18 03:55:15,BioViL-ResNet50,thr_0.5,8,0.9002,38344,0.3601,Negative,3398,0.5,0.8638,0.8786,0.9373,0.907,0.9022,,
+2026-11-18 03:55:15,BioViL-ResNet50,thr_0.5,8,0.9002,38344,0.3601,Positive,1396,0.5,0.8634,0.8169,0.6841,0.7446,0.9021,,
+2026-11-18 03:55:15,BioViL-ResNet50,thr_0.5,8,0.9002,38344,0.3601,OVERALL (macro avg),4794,,0.8636,0.8478,0.8107,0.8258,0.9021,0.8634,0.8636

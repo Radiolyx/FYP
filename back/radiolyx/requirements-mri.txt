@@ -1,0 +1,2 @@
+nibabel>=5.2,<6
+hi-ml-multimodal==0.2.2

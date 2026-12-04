@@ -1,0 +1,422 @@
+.admin-page {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 28px max(24px, calc((100vw - 1120px) / 2));
+  color: #e2e2eb;
+  background: #111319;
+}
+
+.admin-login-card {
+  width: min(100%, 440px);
+  margin: 8vh auto 0;
+  padding: 30px;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 17px;
+  background: #191b22;
+  box-shadow: 0 18px 56px rgb(0 0 0 / 28%);
+}
+
+.admin-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 30px;
+  color: #d4bbff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.admin-brand .material-symbols-outlined {
+  font-size: 24px;
+  font-variation-settings: 'FILL' 1;
+}
+
+.admin-eyebrow {
+  margin: 0 0 8px;
+  color: #b49bd8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+}
+
+.admin-login-card h1,
+.admin-dashboard > h1 {
+  margin: 0;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.admin-description {
+  margin: 9px 0 22px;
+  color: #bfb8ca;
+  font-family: Geist, sans-serif;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.admin-form label {
+  margin-top: 5px;
+  color: #cdc2d8;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+
+.admin-form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 8px;
+  outline: none;
+  color: #e2e2eb;
+  background: #1e1f26;
+  font-family: Geist, sans-serif;
+  font-size: 13px;
+}
+
+.admin-form input:focus {
+  border-color: #8a3ffc;
+  box-shadow: 0 0 0 3px rgb(138 63 252 / 18%);
+}
+
+.admin-primary-button {
+  display: flex;
+  min-height: 45px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 9px;
+  padding: 0 16px;
+  border: 1px solid rgb(255 255 255 / 13%);
+  border-radius: 8px;
+  color: #faf1ff;
+  background: #8a3ffc;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 150ms ease,
+    box-shadow 150ms ease,
+    opacity 150ms ease;
+}
+
+.admin-primary-button:hover:not(:disabled) {
+  background: #984fff;
+  box-shadow: 0 0 18px rgb(138 63 252 / 25%);
+}
+
+.admin-primary-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.admin-back-link {
+  display: block;
+  margin-top: 22px;
+  color: #7df4ff;
+  font-family: Geist, sans-serif;
+  font-size: 12px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.admin-back-link:hover {
+  text-decoration: underline;
+}
+
+.admin-notice {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border: 1px solid rgb(255 255 255 / 8%);
+  border-radius: 8px;
+  font-family: Geist, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.admin-notice.is-error {
+  border-color: rgb(255 180 171 / 20%);
+  color: #ffdad6;
+  background: rgb(147 0 10 / 13%);
+}
+
+.admin-notice.is-success {
+  border-color: rgb(0 238 252 / 18%);
+  color: #b8fbff;
+  background: rgb(0 238 252 / 7%);
+}
+
+.admin-topbar {
+  display: flex;
+  min-height: 58px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(255 255 255 / 7%);
+}
+
+.admin-topbar .admin-brand {
+  margin: 0;
+}
+
+.admin-signout-button {
+  min-height: 36px;
+  padding: 0 13px;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 8px;
+  color: #cdc2d8;
+  background: #191b22;
+  font-family: Geist, sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-signout-button:hover {
+  color: #fff;
+  background: #282a30;
+}
+
+.admin-dashboard {
+  width: min(100%, 1184px);
+  margin: 44px auto 0;
+}
+
+.admin-dashboard > h1 {
+  font-size: 34px;
+}
+
+.admin-dashboard > .admin-description {
+  max-width: 650px;
+}
+
+.admin-dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.admin-panel {
+  padding: 22px;
+  border: 1px solid rgb(255 255 255 / 7%);
+  border-radius: 14px;
+  background: #191b22;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 13%);
+}
+
+.admin-panel h2 {
+  margin: 0;
+  color: #e2e2eb;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.admin-panel-description {
+  margin: 5px 0 17px;
+  color: #968da1;
+  font-family: Geist, sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.admin-hint {
+  margin: 0;
+  color: #968da1;
+  font-family: Geist, sans-serif;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.admin-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid rgb(255 255 255 / 7%);
+}
+
+.admin-list-heading .admin-panel-description {
+  margin-bottom: 0;
+}
+
+.admin-count {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  color: #d4bbff;
+  background: rgb(138 63 252 / 15%);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+}
+
+.admin-empty {
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  color: #968da1;
+  font-family: Geist, sans-serif;
+  font-size: 13px;
+  text-align: center;
+}
+
+.radiologist-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.radiologist-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 72px;
+  border-bottom: 1px solid rgb(255 255 255 / 6%);
+}
+
+.radiologist-list-item:last-child {
+  border-bottom: 0;
+}
+
+.radiologist-avatar {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 12px;
+  color: #d4bbff;
+  background: rgb(138 63 252 / 16%);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.radiologist-details {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 3px;
+  overflow: hidden;
+  font-family: Geist, sans-serif;
+}
+
+.radiologist-details strong,
+.radiologist-details span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.radiologist-details strong {
+  color: #e2e2eb;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.radiologist-details span {
+  color: #a59bad;
+  font-size: 11px;
+}
+
+.radiologist-details .radiologist-license {
+  color: #7df4ff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+}
+
+.admin-loading {
+  margin: 20vh auto 0;
+  color: #cdc2d8;
+  font-family: Geist, sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .admin-page {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .admin-dashboard {
+    margin-top: 32px;
+  }
+
+  .admin-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 440px) {
+  .admin-login-card {
+    margin-top: 4vh;
+    padding: 22px;
+  }
+
+  .admin-dashboard > h1 {
+    font-size: 29px;
+  }
+
+  .admin-panel {
+    padding: 18px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .admin-page {
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .admin-dashboard {
+    width: min(100%, 1600px);
+    margin-top: 56px;
+  }
+
+  .admin-dashboard-grid {
+    gap: 24px;
+  }
+
+  .admin-panel {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 761px) and (max-height: 760px) {
+  .admin-page {
+    padding-top: 16px;
+    padding-bottom: 20px;
+  }
+
+  .admin-dashboard {
+    margin-top: 24px;
+  }
+
+  .admin-dashboard > h1 {
+    font-size: 29px;
+  }
+
+  .admin-panel {
+    padding: 18px;
+  }
+}

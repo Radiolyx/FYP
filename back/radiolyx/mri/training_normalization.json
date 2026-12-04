@@ -1,0 +1,43 @@
+{
+  "status": "verified_reproduction_from_training_artifacts",
+  "model": "medclip_brats",
+  "mean": 0.07960939407348633,
+  "std": 0.18235765397548676,
+  "notebook_printed_mean": "0.0796",
+  "notebook_printed_std": "0.1824",
+  "source": {
+    "notebook": "C:\\Users\\cslabadmin\\Downloads\\BRATS.ipynb",
+    "notebook_execution": "All 10 cells have null execution counts and no saved outputs; values were reproduced from the notebook code.",
+    "excluded_notebook_variant": "A separately shared 4-class notebook hard-codes MEAN=0.5862785803043838 and STD=0.27950088968644304 without calculating them from MRI slices. Its MedCLIP initialization cell errors in offline mode, its later training cells were not executed, and its four-label head is incompatible with the project's three-label checkpoint.",
+    "artifact_archive": "C:\\Users\\cslabadmin\\Desktop\\New folder (3)\\medclip_brats.zip",
+    "artifact_directory": "C:\\Users\\cslabadmin\\Desktop\\New folder (3)\\medclip_brats\\medclip_brats",
+    "training_split": "split_train.csv",
+    "cached_training_images": "slices/*.png",
+    "project_checkpoint": "back/radiolyx/Models/MRI-Models/medclip_brats_best.pt",
+    "checkpoint_sha256": "6c858189a98354814693a0e2b2c809e035ae1bb120967d182d4d9334b025b60b"
+  },
+  "calculation": {
+    "training_rows": 7008,
+    "sample_count": 300,
+    "sample_random_state": 42,
+    "sample_without_replacement": true,
+    "resize": [224, 224],
+    "image_mode": "RGB",
+    "array_dtype": "float32",
+    "scale": "divide by 255.0",
+    "statistics": "Global NumPy mean and population standard deviation (ddof=0) over the stacked sampled images.",
+    "reproduction_runtime": {
+      "pandas": "3.0.5",
+      "numpy": "2.4.6",
+      "Pillow": "12.3.0"
+    }
+  },
+  "verification": {
+    "saved_split_matches_notebook_patient_split": true,
+    "all_sampled_images_exist": true,
+    "sampled_images_match_archive_crc32": true,
+    "project_checkpoint_matches_archived_checkpoint_sha256": true,
+    "repeated_calculation_is_identical": true
+  },
+  "runtime_activation": "Verified values are configured in back/.env; the backend was restarted and the live MRI health endpoint confirms inference is configured. This record itself is provenance-only and is not loaded by inference code."
+}
