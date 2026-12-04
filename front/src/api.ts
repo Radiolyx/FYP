@@ -1,3 +1,7 @@
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL ??
+  (import.meta.env.DEV ? '' : 'https://fyp-backend-tawny.vercel.app')
+
 export class ApiError extends Error {
   readonly status: number
 
@@ -21,7 +25,7 @@ export async function apiRequest<T>(
     headers.set('Content-Type', 'application/json')
   }
 
-  const response = await fetch(path, {
+  const response = await fetch(`${API_BASE_URL}${path}`, {
     ...options,
     credentials: 'include',
     headers,
